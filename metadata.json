@@ -1,0 +1,6 @@
+{
+  "name": "Onde Pure",
+  "description": "Lecteur de radio en ligne sans publicité avec lecture en arrière-plan, recherche instantanée et contrôle du volume.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
