@@ -24,6 +24,7 @@ import { RadioCategory } from './types/radio';
 
 const NAV_ITEMS: { label: string; category: RadioCategory }[] = [
   { label: 'Stations', category: 'Toutes' },
+  { label: 'Maroc', category: 'Maroc' },
   { label: 'Favoris', category: 'Favoris' },
   { label: 'Info', category: 'Info' },
   { label: 'Classique', category: 'Classique' },
@@ -216,7 +217,7 @@ export default function App() {
             <div className="flex items-end justify-between gap-4">
               <div>
                 <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#F3F2EF] text-balance">
-                  Radio en direct, sans publicité
+                  Radio en direct
                 </h1>
                 <p className="mt-1.5 text-sm text-[#9B9FA8]">
                   Sélectionnez une station pour écouter immédiatement, y compris
@@ -240,7 +241,7 @@ export default function App() {
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Rechercher une station (Radio Classique, France Inter, RFI…)"
+                placeholder="Rechercher une station (Medi1, Hit Radio, MFM, RFI…)"
                 aria-label="Rechercher une station de radio"
                 className="w-full h-12 pl-11 pr-11 rounded-xl bg-[#181A1E] border border-[#272A31] text-sm text-[#F3F2EF] placeholder:text-[#6D727C] focus:outline-none focus:border-[#E85A3C] focus:ring-1 focus:ring-[#E85A3C] transition-colors"
               />

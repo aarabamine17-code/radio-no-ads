@@ -1,3 +1,4 @@
+// AVANT
 export type RadioCategory =
   | 'Toutes'
   | 'Favoris'
@@ -7,20 +8,13 @@ export type RadioCategory =
   | 'Musique'
   | 'Jazz';
 
-export interface RadioStation {
-  id: string;
-  name: string;
-  category: Exclude<RadioCategory, 'Toutes' | 'Favoris'>;
-  frequency: string;
-  bitrate: string;
-  tagline: string;
-  streamUrls: string[];
-  monogram: string;
-  artwork?: string;
-  accentTint: string;
-  region: string;
-}
-
-export type PlaybackStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'error';
-
-export type SleepTimerOption = 0 | 15 | 30 | 60;
+// APRÈS
+export type RadioCategory =
+  | 'Toutes'
+  | 'Favoris'
+  | 'Maroc'
+  | 'Info'
+  | 'Classique'
+  | 'Culture'
+  | 'Musique'
+  | 'Jazz';
